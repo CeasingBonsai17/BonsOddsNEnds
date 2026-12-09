@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "oddsnends:laco_bar"
+    },
+    {
+      "item": "oddsnends:peeled_mandrake"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "result": {
+    "id": "oddsnends:laco_covered_mandrake"
+  }
+}

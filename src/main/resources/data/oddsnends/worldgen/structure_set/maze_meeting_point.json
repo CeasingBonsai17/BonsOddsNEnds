@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "oddsnends:maze_meeting_point",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 20,
+    "separation": 10,
+    "salt": 3,
+    "frequency": 1
+  }
+}

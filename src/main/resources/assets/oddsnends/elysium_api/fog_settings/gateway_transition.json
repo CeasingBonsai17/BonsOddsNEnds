@@ -1,0 +1,8 @@
+{
+  "fog_start_multiplier": -1.2,
+  "fog_end_multiplier": 0.3,
+  "event_flags": [
+    "oddsnends:gateway_flag"
+  ],
+  "priority": 2
+}

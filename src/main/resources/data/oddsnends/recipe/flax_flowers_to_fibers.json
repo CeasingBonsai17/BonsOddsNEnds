@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "flax_fibers",
+  "ingredients": [
+    {
+      "item": "oddsnends:dried_flax_flowers"
+    }
+  ],
+  "result": {
+    "id": "oddsnends:flax_fibers"
+  }
+}

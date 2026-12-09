@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "oddsnends:algae"
+    }
+  },
+  "result": {
+    "id": "oddsnends:algae_bag"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "oddsnends:manastone_bricks"
+  },
+  "result": {
+    "id": "oddsnends:manastone_brick_slab",
+    "count": 2
+  }
+}

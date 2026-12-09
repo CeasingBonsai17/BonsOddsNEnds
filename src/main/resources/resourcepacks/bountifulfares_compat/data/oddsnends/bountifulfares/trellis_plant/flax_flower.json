@@ -1,0 +1,6 @@
+{
+  "plant": "oddsnends:flax_flowers",
+  "model": "default",
+  "texture": "oddsnends:block/flax_flower_trellis",
+  "can_duplicate": true
+}

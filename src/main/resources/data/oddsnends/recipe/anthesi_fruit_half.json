@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "oddsnends:anthesi_fruit"
+    }
+  ],
+  "result": {
+    "id": "oddsnends:anthesi_fruit_half",
+    "count": 2
+  }
+}

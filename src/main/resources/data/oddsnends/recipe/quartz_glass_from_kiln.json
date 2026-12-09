@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "clayworks"
+    },
+    {
+      "type": "clayworks:config",
+      "value": "kiln"
+    }
+  ],
+  "recipe": {
+    "type": "clayworks:baking",
+    "category": "blocks",
+    "cookingtime": 100,
+    "experience": 0.1,
+    "ingredient": {
+      "item": "oddsnends:quartz_sand"
+    },
+    "result": {
+      "id": "oddsnends:quartz_glass"
+    }
+  }
+}

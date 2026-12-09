@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "oddsnends:rough_quartz"
+  },
+  "result": {
+    "id": "oddsnends:rough_quartz_slab",
+    "count": 2
+  }
+}

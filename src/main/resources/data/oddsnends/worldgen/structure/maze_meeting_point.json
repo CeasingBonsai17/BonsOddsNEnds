@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": "oddsnends:the_catacombs",
+  "step": "underground_decoration",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {},
+  "start_pool": "oddsnends:maze_meeting_points",
+  "size": 1,
+  "start_height": {
+    "absolute": 1
+  },
+  "max_distance_from_center": 1,
+  "use_expansion_hack": false
+}

@@ -1,0 +1,26 @@
+{
+  "description": {
+    "color": "#DFAFA0",
+    "translate": "flavor.oddsnends.neapolitan.anthesi"
+  },
+  "effects": [
+    {
+      "type": "neapolitan:apply_mob_effect",
+      "max_amplifier": 0.0,
+      "max_duration": {
+        "type": "minecraft:linear",
+        "base": 20.0,
+        "per_level_above_first": 20.0
+      },
+      "min_amplifier": 0.0,
+      "min_duration": {
+        "type": "minecraft:linear",
+        "base": 20.0,
+        "per_level_above_first": 20.0
+      },
+      "to_apply": "minecraft:resistance"
+    }
+  ],
+  "ingredient": "oddsnends:anthesi_fruit_half",
+  "milkshake_cauldron": "minecraft:water_cauldron"
+}

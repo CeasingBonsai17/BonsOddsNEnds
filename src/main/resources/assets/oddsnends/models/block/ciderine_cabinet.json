@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "oddsnends:block/ciderine_cabinet_front",
+    "side": "oddsnends:block/ciderine_cabinet_side",
+    "top": "oddsnends:block/ciderine_cabinet_top"
+  }
+}

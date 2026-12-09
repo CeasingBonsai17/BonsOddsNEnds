@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "oddsnends:block/ciderine_trellis",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "oddsnends:block/ciderine_trellis"
+    },
+    "facing=south": {
+      "model": "oddsnends:block/ciderine_trellis",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "oddsnends:block/ciderine_trellis",
+      "y": 270
+    }
+  }
+}

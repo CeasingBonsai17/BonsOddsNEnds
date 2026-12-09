@@ -1,0 +1,22 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"1": "oddsnends:block/small_manastone_bricks_exposed",
+		"2": "oddsnends:block/small_manastone_bricks",
+		"3": "oddsnends:block/small_manastone_bricks_top",
+		"particle": "oddsnends:block/small_manastone_bricks"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [8, 16, 8],
+			"faces": {
+				"north": {"uv": [8, 0, 16, 16], "texture": "#2", "cullface": "north"},
+				"west": {"uv": [0, 0, 8, 16], "texture": "#2", "cullface": "west"},
+				"up": {"uv": [0, 0, 8, 8], "texture": "#3", "cullface": "up"},
+				"down": {"uv": [0, 0, 8, 8], "texture": "#1", "cullface": "down"}
+			}
+		}
+	]
+}

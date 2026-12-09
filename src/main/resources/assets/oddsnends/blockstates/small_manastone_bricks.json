@@ -1,0 +1,82 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "oddsnends:block/small_manastone_bricks_outer",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "oddsnends:block/small_manastone_bricks_outer",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "oddsnends:block/small_manastone_bricks_outer",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "oddsnends:block/small_manastone_bricks_outer",
+        "uvlock": true
+      },
+      "when": {
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "oddsnends:block/small_manastone_bricks_inner",
+        "y": 90,
+        "uvlock": true
+      },
+      "when": {
+        "north": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "oddsnends:block/small_manastone_bricks_inner",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "east": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "oddsnends:block/small_manastone_bricks_inner",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "south": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "oddsnends:block/small_manastone_bricks_inner",
+        "uvlock": true
+      },
+      "when": {
+        "west": "false"
+      }
+    }
+  ]
+}

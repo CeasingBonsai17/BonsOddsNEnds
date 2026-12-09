@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "oddsnends:block/catacombs_gateway",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "oddsnends:block/catacombs_gateway",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "oddsnends:block/catacombs_gateway"
+    },
+    "facing=west": {
+      "model": "oddsnends:block/catacombs_gateway",
+      "y": 90
+    }
+  }
+}

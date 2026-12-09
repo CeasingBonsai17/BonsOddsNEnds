@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#oddsnends:spawns_giant_padma",
+  "features": "oddsnends:patch_rusty_clovers",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "oddsnends:shorestone"
+  },
+  "result": {
+    "id": "oddsnends:shorestone_bricks"
+  }
+}

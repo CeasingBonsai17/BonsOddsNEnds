@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#oddsnends:spawns_ciderine_trees",
+  "features": "oddsnends:ciderine",
+  "step": "vegetal_decoration"
+}

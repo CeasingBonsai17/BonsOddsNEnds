@@ -1,0 +1,14 @@
+{
+  "feature": "oddsnends:catacombs/maze/level_0",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height":{
+        "absolute": 0
+      }
+    }
+  ]
+}

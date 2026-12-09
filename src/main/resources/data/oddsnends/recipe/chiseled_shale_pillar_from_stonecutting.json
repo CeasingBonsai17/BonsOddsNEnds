@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "oddsnends:shale_pillar"
+  },
+  "result": {
+    "id": "oddsnends:chiseled_shale_pillar"
+  }
+}

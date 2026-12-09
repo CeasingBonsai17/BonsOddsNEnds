@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "oddsnends:shale"
+  },
+  "result": {
+    "id": "oddsnends:polished_shale"
+  }
+}

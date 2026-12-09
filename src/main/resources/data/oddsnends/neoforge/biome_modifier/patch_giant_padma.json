@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#oddsnends:spawns_giant_padma",
+  "features": "oddsnends:patch_giant_padma",
+  "step": "vegetal_decoration"
+}

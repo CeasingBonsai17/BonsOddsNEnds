@@ -1,0 +1,14 @@
+{
+  "bowl_description": {
+    "translate": "item.oddsnends.ciderine_ice_cream"
+  },
+  "bowl_item_model": "oddsnends:ciderine_ice_cream",
+  "cone_description": {
+    "translate": "item.oddsnends.ciderine_ice_cream_cone"
+  },
+  "ice_cream": {
+    "primary_flavor": "oddsnends:ciderine",
+    "secondary_flavor": "oddsnends:ciderine",
+    "tertiary_flavor": "oddsnends:ciderine"
+  }
+}

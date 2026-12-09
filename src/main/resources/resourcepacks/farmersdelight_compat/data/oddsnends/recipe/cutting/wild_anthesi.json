@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "oddsnends:wild_anthesi"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "oddsnends:anthesi_fruit"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

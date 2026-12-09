@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "oddsnends:ciderine_slab"
+    },
+    "C": {
+      "item": "oddsnends:ciderine_trapdoor"
+    }
+  },
+  "pattern": [
+    "###",
+    "C C",
+    "###"
+  ],
+  "result": {
+    "id": "oddsnends:ciderine_cabinet"
+  }
+}

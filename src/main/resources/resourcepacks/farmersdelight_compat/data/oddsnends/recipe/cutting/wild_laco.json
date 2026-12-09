@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "oddsnends:wild_laco"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "oddsnends:laco_beans"
+      }
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "minecraft:light_gray_dye"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "oddsnends:block/manastone_tiles_x"
+    },
+    "axis=z": {
+      "model": "oddsnends:block/manastone_tiles_z"
+    }
+  }
+}

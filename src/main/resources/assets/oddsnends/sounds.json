@@ -1,0 +1,30 @@
+{
+  "block.quartz_sand.step": {
+    "sounds": [
+      "step/sand1",
+      "step/sand2",
+      "step/sand3",
+      "oddsnends:block/quartz_sand/step1",
+      "oddsnends:block/quartz_sand/step2",
+      "oddsnends:block/quartz_sand/step3",
+      "oddsnends:block/quartz_sand/step4",
+      "oddsnends:block/quartz_sand/step5"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.quartz_sand.break": {
+    "sounds": [
+      "block/suspicious_sand/break2",
+      "block/suspicious_sand/break6"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "item.ice_cream.eat": {
+    "sounds": [
+      "neapolitan:item/ice_cream/eat1",
+      "neapolitan:item/ice_cream/eat2",
+      "neapolitan:item/ice_cream/eat3"
+    ],
+    "subtitle": "subtitles.neapolitan.item.ice_cream.eat"
+  }
+}

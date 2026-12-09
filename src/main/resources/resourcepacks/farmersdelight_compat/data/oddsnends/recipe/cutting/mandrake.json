@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "oddsnends:mandrake"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "oddsnends:peeled_mandrake"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

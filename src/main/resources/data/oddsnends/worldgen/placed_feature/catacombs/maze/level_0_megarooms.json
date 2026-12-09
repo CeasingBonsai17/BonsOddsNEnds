@@ -1,0 +1,14 @@
+{
+  "feature": "oddsnends:catacombs/maze/level_0_megarooms",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height":{
+        "absolute": 0
+      }
+    }
+  ]
+}

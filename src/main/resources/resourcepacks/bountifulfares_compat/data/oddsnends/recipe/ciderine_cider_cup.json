@@ -1,0 +1,11 @@
+{
+  "type": "bountifulfares:fermenting",
+  "ingredient": {
+    "item": "oddsnends:ciderine"
+  },
+  "particle_color": 16084034,
+  "result": {
+    "id": "oddsnends:ciderine_cider_cup"
+  },
+  "result_count": 1
+}

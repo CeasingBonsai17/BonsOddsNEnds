@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "oddsnends:block/linen_bag_bottom",
+    "east": "oddsnends:block/algae_bag_side",
+    "north": "oddsnends:block/algae_bag_side_tied",
+    "particle": "#up",
+    "south": "oddsnends:block/algae_bag_side_tied",
+    "up": "oddsnends:block/algae_bag_top",
+    "west": "oddsnends:block/algae_bag_side"
+  }
+}

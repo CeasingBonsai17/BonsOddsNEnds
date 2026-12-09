@@ -1,0 +1,42 @@
+{
+  "type": "elysium_api:structure_stamp",
+  "config": {
+    "rotation": "none",
+    "origin_type": "corner",
+    "templates": [
+      {
+        "data": "oddsnends:catacombs_maze/maze_halls_0",
+        "weight": 20
+      },
+      {
+        "data": "oddsnends:catacombs_maze/maze_halls_1",
+        "weight":20
+      },
+      {
+        "data": "oddsnends:catacombs_maze/maze_halls_2",
+        "weight": 20
+      },
+      {
+        "data": "oddsnends:catacombs_maze/maze_halls_3",
+        "weight":20
+      },
+      {
+        "data": "oddsnends:catacombs_maze/maze_dungeon",
+        "weight": 12
+      },
+      {
+        "data": "oddsnends:catacombs_maze/maze_rest",
+        "weight": 8
+      },
+      {
+        "data": "oddsnends:catacombs_maze/maze_tomb",
+        "weight": 7
+      },
+      {
+        "data": "oddsnends:catacombs_maze/maze_well_room",
+        "weight": 3
+      }
+    ],
+    "processors": "oddsnends:catacombs_maze"
+  }
+}

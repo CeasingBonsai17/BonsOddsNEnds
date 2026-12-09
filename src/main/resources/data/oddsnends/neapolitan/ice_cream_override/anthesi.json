@@ -1,0 +1,14 @@
+{
+  "bowl_description": {
+    "translate": "item.oddsnends.anthesi_ice_cream"
+  },
+  "bowl_item_model": "oddsnends:anthesi_ice_cream",
+  "cone_description": {
+    "translate": "item.oddsnends.anthesi_ice_cream_cone"
+  },
+  "ice_cream": {
+    "primary_flavor": "oddsnends:anthesi",
+    "secondary_flavor": "oddsnends:anthesi",
+    "tertiary_flavor": "oddsnends:anthesi"
+  }
+}

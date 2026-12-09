@@ -1,0 +1,14 @@
+{
+  "type": "elysium_api:structure_stamp",
+  "config": {
+    "rotation": "none",
+    "origin_type": "centered",
+    "templates": [
+      {
+        "data": "oddsnends:catacombs_maze/megarooms/maze_meeting_point",
+        "weight": 10
+      }
+    ],
+    "processors": "oddsnends:catacombs_maze"
+  }
+}

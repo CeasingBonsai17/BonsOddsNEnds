@@ -1,0 +1,11 @@
+{
+  "type": "oddsnends:the_catacombs",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "oddsnends:the_catacombs",
+    "biome_source": {
+      "type": "fixed",
+      "biome": "oddsnends:the_catacombs"
+    }
+  }
+}
