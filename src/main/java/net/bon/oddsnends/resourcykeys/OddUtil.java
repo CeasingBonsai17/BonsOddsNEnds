@@ -30,8 +30,8 @@ public class OddUtil {
         BlockPos.MutableBlockPos pos1 = pos.below().mutable();
 
         for(int i = 3; i > 0; i--) {
+            neighborPos.add(pos1.immutable());
             for(Direction dir : Direction.Plane.HORIZONTAL) {
-                neighborPos.add(pos1.immutable());
                 neighborPos.add(pos1.relative(dir));
                 if(i == 2) neighborPos.add(pos1.relative(dir).relative(dir.getClockWise()));
             }

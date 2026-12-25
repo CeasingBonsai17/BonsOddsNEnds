@@ -32,5 +32,4 @@ run/
 **/src/generated/**/.cache/
 repo/
 !**/src/**/repo/
-/libs/bountifulfares-neoforge-1.21.1-3.0.11.jar
-/libs/ElysiumAPI-1.21.1-2.0.0-BETA.24.jar
+.libs/

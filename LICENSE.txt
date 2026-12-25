@@ -6,4 +6,3 @@ This license applies to any file in the following directories:
 All other files are under the following license:
 
 GNU Affero General Public License v3
-

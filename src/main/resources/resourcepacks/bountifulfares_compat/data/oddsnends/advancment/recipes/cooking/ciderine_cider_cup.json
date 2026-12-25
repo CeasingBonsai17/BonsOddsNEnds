@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oddsnends:ciderine_cider_jar"
+        "recipe": "oddsnends:ciderine_cider_cup"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -28,7 +28,7 @@
   ],
   "rewards": {
     "recipes": [
-      "oddsnends:ciderine_cider_jar"
+      "oddsnends:ciderine_cider_cup"
     ]
   },
   "sends_telemetry_event": false

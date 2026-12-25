@@ -27,7 +27,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oddsnends:ciderine_compote_jar"
+        "recipe": "oddsnends:ciderine_compote_cup"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -41,7 +41,7 @@
   ],
   "rewards": {
     "recipes": [
-      "oddsnends:ciderine_compote_jar"
+      "oddsnends:ciderine_compote_cup"
     ]
   },
   "sends_telemetry_event": false

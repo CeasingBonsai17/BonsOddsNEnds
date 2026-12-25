@@ -36,22 +36,9 @@ public class SpinerootBlock extends BushBlock {
         return simpleCodec(SpinerootBlock::new);
     }
 
-//
-//            if (tickCount != 0) tickCount = tickCount -1;
-//
-//            if(tickCount == 0 && !entity.isSteppingCarefully() && state.getValue(STAGE) != 3) {
-//                level.setBlock(pos, state.setValue(STAGE, state.getValue(STAGE) +1), 2);
-//                tickCount = 10;
-//            }
-//
-//            if (state.getValue(STAGE) == 3) {
-//                if(entity instanceof LivingEntity) {
-//                    entity.hurt(entity.damageSources().cactus(), 1.5f);
-//                }
-//                setStageAndScheduleTick(state, level, pos, 3, 40);
-//            }
+
     public void entityInside(BlockState state, Level level, BlockPos pos, Entity entity) {
-        if (!level.isClientSide) {
+        if (!level.isClientSide && entity instanceof LivingEntity) {
             if (state.getValue(STAGE) == 0) {
                 setStageAndScheduleTick(state, level, pos, 1, 10);
             } if (state.getValue(STAGE) == 1 && !entity.isSteppingCarefully()) {
@@ -70,16 +57,6 @@ public class SpinerootBlock extends BushBlock {
         level.scheduleTick(pos, this, delay);
         level.gameEvent(null, GameEvent.BLOCK_CHANGE, pos);
     }
-
-//    public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource source) {
-//        if (state.getValue(STAGE) == 3) {
-//            setStageAndScheduleTick(state, level, pos, 2, 10);
-//        } if (state.getValue(STAGE) == 2) {
-//            setStageAndScheduleTick(state, level, pos, 1, 10);
-//        } else if (state.getValue(STAGE) == 1) {
-//            setStageAndScheduleTick(state, level, pos, 0, 10);
-//        }
-//    }
 
     public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource source) {
         if (state.getValue(STAGE) == 2) {
